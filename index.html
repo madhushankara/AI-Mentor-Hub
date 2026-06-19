@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Mentor Hub - Advanced Career Mentor</title>
+  </head>
+  <body>
+    <div id="app">
+      <!-- Background Ambient Glows -->
+      <div class="ambient-glow glow-1"></div>
+      <div class="ambient-glow glow-2"></div>
+
+      <!-- Navigation Sidebar -->
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+              <path d="M12 6v12"/>
+              <path d="M8 10c0-2 2-2 2-2s2 0 2 2-2 2-2 2s-2 0-2-2z"/>
+              <path d="M12 14c0 2 2 2 2 2s2 0 2-2-2-2-2-2s-2 0-2 2z"/>
+            </svg>
+          </div>
+          <span class="brand-title">AI MENTOR HUB</span>
+        </div>
+
+        <nav class="nav-menu">
+          <a class="nav-item active" id="btn-roadmap">
+            <!-- Roadmap Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <line x1="9" y1="3" x2="9" y2="21"/>
+              <line x1="15" y1="3" x2="15" y2="21"/>
+              <line x1="3" y1="9" x2="21" y2="9"/>
+              <line x1="3" y1="15" x2="21" y2="15"/>
+            </svg>
+            Roadmap & Goals
+          </a>
+          <a class="nav-item" id="btn-sandbox">
+            <!-- Sandbox Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+              <line x1="12" y1="22.08" x2="12" y2="12"/>
+            </svg>
+            Logic Sandbox
+          </a>
+          <a class="nav-item" id="btn-simulator">
+            <!-- Simulator Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+            Aptitude Simulator
+          </a>
+          <a class="nav-item" id="btn-proof-of-work">
+            <!-- Proof of Work Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+            Proof of Work
+          </a>
+          <a class="nav-item" id="btn-jobs">
+            <!-- Briefcase Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+            </svg>
+            AI Job Market
+          </a>
+          <a class="nav-item" id="btn-chat">
+            <!-- Messages Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+            Mentor Dialogue
+          </a>
+        </nav>
+
+        <!-- Hologram Mentor Console -->
+        <div class="agent-console">
+          <div class="agent-header">
+            <div class="agent-avatar-container">
+              <div class="agent-avatar"></div>
+              <div class="agent-pulse"></div>
+            </div>
+            <div>
+              <div class="agent-name">AI Mentor Advisor</div>
+              <div class="agent-status">Online</div>
+            </div>
+          </div>
+          <div class="agent-speech" id="agent-mini-speech">
+            Analyzing profile... Complete assessments to unlock job boards and verify portfolios.
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Workspace Section -->
+      <main class="workspace">
+        <header class="topbar">
+          <div>
+            <span class="progress-label" style="color: var(--secondary)">AI Specialist Specialization</span>
+            <h2 style="font-family: var(--font-title); font-size: 1.15rem;" id="dashboard-headline">Core Curriculum Track</h2>
+          </div>
+
+          <div class="user-progress-container">
+            <div class="progress-summary-info">
+              <span class="progress-label">Global Progress</span>
+              <div class="progress-value" id="global-progress-percent">0%</div>
+            </div>
+            <div class="progress-ring-mini">
+              <svg>
+                <circle class="progress-ring-bg" cx="24" cy="24" r="20"/>
+                <circle class="progress-ring-fill" id="progress-circle-indicator" cx="24" cy="24" r="20" stroke-dasharray="125.6" stroke-dashoffset="125.6"/>
+              </svg>
+            </div>
+            <button class="profile-button" id="btn-reopen-profile">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+              <span>AI Profiler</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Page 1: Roadmap Dashboard -->
+        <section class="page-content active" id="page-roadmap">
+          <div class="page-header">
+            <h1 id="roadmap-heading">Interactive Learning Roadmap</h1>
+            <p>Complete training blocks to fill skill gaps. Progress directly affects your readiness score and unlocks real job opportunities.</p>
+          </div>
+
+          <div class="roadmap-container">
+            <div class="phases-list" id="phases-list-container">
+              <!-- Rendered Dynamically -->
+            </div>
+            <div class="phase-detail-panel" id="phase-detail-panel">
+              <!-- Rendered Dynamically -->
+            </div>
+          </div>
+        </section>
+
+        <!-- Page 2: Logic Sandbox -->
+        <section class="page-content" id="page-sandbox">
+          <div class="page-header">
+            <h1>Logical vs. Probabilistic Sandbox</h1>
+            <p>Compare deterministic logic (SQL filters) with probabilistic outputs (confidence values & data drift parameters).</p>
+          </div>
+          <div id="sandbox-component-root">
+            <!-- Rendered Dynamically -->
+          </div>
+        </section>
+
+        <!-- Page 3: Aptitude Simulator -->
+        <section class="page-content" id="page-simulator">
+          <div class="page-header">
+            <h1>Aptitude & System Design Simulator</h1>
+            <p>Submit logical multiple choice checks and write your production-ready RAG architecture system blueprint to earn scores.</p>
+          </div>
+          <div id="simulator-component-root">
+            <!-- Rendered Dynamically -->
+          </div>
+        </section>
+
+        <!-- Page 4: Proof of Work -->
+        <section class="page-content" id="page-proof-of-work">
+          <div class="page-header">
+            <h1>Proof of Work Verification</h1>
+            <p>Submit your live deployment or project repository URL to verify technical execution and unlock the highest job rankings.</p>
+          </div>
+          <div id="pow-component-root">
+            <!-- Rendered Dynamically -->
+          </div>
+        </section>
+
+        <!-- Page 5: Job Portal -->
+        <section class="page-content" id="page-jobs">
+          <div class="page-header">
+            <h1>Dynamic AI Job Market</h1>
+            <p>Target job postings matching modern AI positions on LinkedIn and Naukri. Complete required training milestones to unlock job applications.</p>
+          </div>
+
+          <div class="jobs-layout">
+            <div class="jobs-sidebar">
+              <span class="job-filter-title">Filter by Milestone</span>
+              <button class="filter-btn active" data-filter="all">Show All Roles</button>
+              <button class="filter-btn" data-filter="phase1">DL & PyTorch</button>
+              <button class="filter-btn" data-filter="phase2">LLM & Search</button>
+              <button class="filter-btn" data-filter="phase3">Agents & RAG</button>
+              <button class="filter-btn" data-filter="verified">Senior Roles</button>
+              <button class="filter-btn" data-filter="unlocked">Unlocked Only</button>
+            </div>
+
+            <div class="jobs-grid" id="jobs-grid-container">
+              <!-- Rendered Dynamically -->
+            </div>
+          </div>
+        </section>
+
+        <!-- Page 6: Agent dialogue -->
+        <section class="page-content" id="page-chat">
+          <div class="page-header">
+            <h1>Agent Mentor Consultation</h1>
+            <p>Discuss your career path, identify technical blocks, and receive personalized learning timeline optimization from your AI mentor.</p>
+          </div>
+
+          <div class="agent-chat-layout">
+            <div class="agent-profile-info">
+              <div class="agent-large-avatar"></div>
+              <h3 class="agent-info-title">AI Mentor Hub</h3>
+              <p class="agent-info-subtitle">Autonomous AI Career Advisor</p>
+              
+              <div class="agent-metrics">
+                <div class="agent-metric-row">
+                  <span class="agent-metric-label">Assessed Profile:</span>
+                  <span class="agent-metric-value" id="chat-meta-profile">-</span>
+                </div>
+                <div class="agent-metric-row">
+                  <span class="agent-metric-label">AI Proficiency:</span>
+                  <span class="agent-metric-value" id="chat-meta-proficiency">-</span>
+                </div>
+                <div class="agent-metric-row">
+                  <span class="agent-metric-label">Time Commitment:</span>
+                  <span class="agent-metric-value" id="chat-meta-hours">-</span>
+                </div>
+                <div class="agent-metric-row">
+                  <span class="agent-metric-label">Target Jobs:</span>
+                  <span class="agent-metric-value" id="chat-meta-jobs">0 / 8 unlocked</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="chat-panel">
+              <div class="chat-messages" id="chat-messages-container">
+                <!-- Rendered Dynamically -->
+              </div>
+              <div class="chat-input-area">
+                <input type="text" id="chat-input-field" placeholder="Ask AI Mentor about PyTorch, RAG, career options, or study schedules..." />
+                <button class="btn btn-primary" id="btn-send-chat" style="padding: 10px 20px;">Send</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Onboarding Modal Wizard -->
+      <div class="modal-overlay" id="onboarding-modal">
+        <div class="modal">
+          <div class="modal-header">
+            <h2>AI Career Assessment</h2>
+            <p>Establish your professional profile to generate a customized AI learning track and job timeline.</p>
+          </div>
+
+          <!-- Wizard Step 1: Background -->
+          <div class="wizard-step active" data-step="1">
+            <h3 style="margin-bottom: 16px; font-family: var(--font-title);">1. What is your software engineering background?</h3>
+            <div class="option-grid" id="onboarding-backgrounds">
+              <div class="select-card selected" data-value="backend">
+                <h4>Backend Engineer</h4>
+                <p>Skilled in database architecture, server logics, API optimization, and Python/Node systems.</p>
+              </div>
+              <div class="select-card" data-value="frontend">
+                <h4>Frontend Engineer</h4>
+                <p>Skilled in client interfaces, UI frameworks, responsive web designs, and browser mechanics.</p>
+              </div>
+              <div class="select-card" data-value="data">
+                <h4>Data Analyst / Scientist</h4>
+                <p>Experienced in statistics, data pipelines, SQL, visualization libraries, and basic scripting.</p>
+              </div>
+              <div class="select-card" data-value="freshgrad">
+                <h4>Student / Fresh Graduate</h4>
+                <p>Solid computer science basics, fast learner, looking to build a foundational career path.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Wizard Step 2: AI Level -->
+          <div class="wizard-step" data-step="2">
+            <h3 style="margin-bottom: 16px; font-family: var(--font-title);">2. What is your current AI / Machine Learning level?</h3>
+            <div class="option-grid" id="onboarding-skills">
+              <div class="select-card selected" data-value="beginner">
+                <h4>Absolute Beginner</h4>
+                <p>Never trained a neural network, unfamiliar with tensors, but solid at writing standard code.</p>
+              </div>
+              <div class="select-card" data-value="intermediate">
+                <h4>Familiar with ML Basics</h4>
+                <p>Knows regression, random forests, basic linear algebra, but hasn't built modern deep learning apps.</p>
+              </div>
+              <div class="select-card" data-value="applied">
+                <h4>Applied Generative AI</h4>
+                <p>Has built apps with OpenAI APIs, understands prompt engineering, but wants to build custom neural nets.</p>
+              </div>
+              <div class="select-card" data-value="advanced">
+                <h4>Experienced Practitioner</h4>
+                <p>Knows neural networks, can train models, but looking to master autonomous agent graphs and LLMOps scale.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Wizard Step 3: Commitment & Geography -->
+          <div class="wizard-step" data-step="3">
+            <h3 style="margin-bottom: 16px; font-family: var(--font-title);">3. Learning Schedule & Location</h3>
+            <div class="input-group">
+              <label>Weekly Learning Time Commitment</label>
+              <div class="slider-container">
+                <input type="range" id="input-weekly-hours" min="5" max="40" value="15" step="5" />
+                <span class="slider-value" id="hours-display-val">15 hrs/wk</span>
+              </div>
+              <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 6px;">
+                Higher commitment lets AI Mentor schedule tighter milestones and accelerates job unlocks.
+              </p>
+            </div>
+            
+            <div class="input-group">
+              <label>Target Job Market Geography</label>
+              <div class="option-grid" id="onboarding-location" style="grid-template-columns: repeat(3, 1fr); gap: 10px;">
+                <div class="select-card selected" data-value="Coimbatore" style="padding: 12px; text-align: center;">
+                  <h4 style="font-size: 0.95rem;">Coimbatore</h4>
+                  <p style="font-size: 0.7rem; color: var(--text-muted);">Emerging tech hub focus</p>
+                </div>
+                <div class="select-card" data-value="Bengaluru" style="padding: 12px; text-align: center;">
+                  <h4 style="font-size: 0.95rem;">Bengaluru</h4>
+                  <p style="font-size: 0.7rem; color: var(--text-muted);">Silicon Valley of India</p>
+                </div>
+                <div class="select-card" data-value="Remote" style="padding: 12px; text-align: center;">
+                  <h4 style="font-size: 0.95rem;">Remote</h4>
+                  <p style="font-size: 0.7rem; color: var(--text-muted);">Global/India Remote</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Modal Wizard Buttons -->
+          <div class="modal-footer">
+            <button class="btn btn-secondary" id="btn-wizard-prev" style="visibility: hidden;">Previous</button>
+            <button class="btn btn-primary" id="btn-wizard-next">Next</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
